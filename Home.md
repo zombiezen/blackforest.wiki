@@ -1,42 +1,24 @@
-# Welcome
+# GLaDOS
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+![GLaDOS](GLaDOS.png)
 
-## Wiki features
+Oh, it's you.  I think we can put aside our differences and organize code.  For science.  You
+monster.
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+## The Idea
 
-The wiki itself is actually a mercurial repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+GLaDOS is the _**G**iant **L**ibrary **a**nd **D**istributed **O**rganizing **S**ystem_.  Its
+purpose is to organize the vast amount of code I have created over the years.
 
-Go ahead and try:
+* **Accessibility**: Access and modify code from any computer
+* **Code Reuse**: Search all code
+* **Preservation**: Keep code backed up
+* **Publishing**: Share code with others (in a sane way), but don't require publishing.
 
-```
-$ hg clone https://bitbucket.org/zombiezen/glados/wiki
-```
+[Original Brainstorm Session](Brainstorm)
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+## Specs
 
-## Syntax highlighting
+**TODO**
 
-
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
-
-[Pygments]: http://www.pygments.org/
-
-
-Here's an example of some Python code:
-
-```
-#!python
-
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
-
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
+<!-- vim: set ft=markdown et ts=8 sts=4 sw=4 tw=100: -->
