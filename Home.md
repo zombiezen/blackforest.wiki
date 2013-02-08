@@ -20,5 +20,3 @@ purpose is to organize the vast amount of code I have created over the years.
 ## Specs
 
 **TODO**
-
-<!-- vim: set ft=markdown et ts=8 sts=4 sw=4 tw=100: -->

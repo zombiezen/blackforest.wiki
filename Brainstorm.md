@@ -66,5 +66,3 @@
 # Tools
 
 * csearch
-
-<!-- vim: set ft=markdown et ts=8 sts=4 sw=4 tw=100: -->
