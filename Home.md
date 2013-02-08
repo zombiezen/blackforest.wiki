@@ -19,4 +19,4 @@ purpose is to organize the vast amount of code I have created over the years.
 
 ## Specs
 
-**TODO**
+* [Catalog Format](Catalog Format v1)
