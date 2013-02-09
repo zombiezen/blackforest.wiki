@@ -3,8 +3,9 @@
 # IDs
 
 GLaDOS IDs are 72-bit (9-byte) unsigned integers, encoded as Base64.  The two non-alphanumeric
-characters -- 62 and 63 -- are `-` (hyphen) and `_` (underscore), respectively.  Because the IDs
-are 9-byte entities, there is no need for padding characters.
+characters -- 62 and 63 -- are `-` (hyphen) and `_` (underscore), respectively.  This is the
+alternate encoding specified in RFC 4648. Because the IDs are 9-byte entities, there is no need for
+padding characters.
 
 An example:
 
@@ -19,13 +20,25 @@ An example:
     │   └── glados.json
     └── version.json
 
+# version.json
+
+`version.json` must be present in every catalog.  For this version of the specification,
+`version.json` must contain a JSON object with the key `version` and the value `1`.
+
+    :::javascript
+    {"version": 1}
+
+# catalog.json
+
+TBD
+
 # Project Files
 
 Each project file (a file inside the `projects` directory) will be stored as a JSON object.
 
 ## Example Project
 
-    #!javascript
+    :::javascript
     {
         "id": "b11dzGs4SQid",
         "shortname": "glados",
