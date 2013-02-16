@@ -1,5 +1,10 @@
 # Catalog Format (Version 1)
 
+# Specifications Used
+
+* [JSON](http://www.json.org/)
+* [RFC 4648](http://tools.ietf.org/html/rfc4648)
+
 # IDs
 
 GLaDOS IDs are 72-bit (9-byte) unsigned integers, encoded as Base64.  The two non-alphanumeric
@@ -15,6 +20,7 @@ An example:
 
     catalog
     ├── catalog.json
+    ├── catalog.lock
     ├── projects
     │   ├── amethyst.json
     │   └── glados.json
@@ -30,7 +36,40 @@ An example:
 
 # catalog.json
 
-TBD
+The catalog object
+
+## Schema
+
+<dl>
+<dt>`id_to_shortname`</dt>
+<dd>A mapping of IDs to short names.</dd>
+</dl>
+
+## Operations
+
+### Modifying the Catalog
+
+The catalog is designed to be readable by many processes, but only modifiable by one process.  To
+perform any changes in the catalog directory, a process should first create a `catalog.lock` file.
+Its contents are unimportant.
+
+### Renaming a Project
+
+A rename should ensure consistent reads throughout the process.
+
+1. Copy the project from the source file to destination file (the destination short name should not
+   exist)
+2. Rewrite the catalog to update the `id_to_shortname` mapping
+3. Delete the source project file
+
+## Example Catalog
+
+    :::javascript
+    {
+        "id_to_shortname": {
+            "b11dzGs4SQid": "glados"
+        }
+    }
 
 # Project Files
 
