@@ -40,10 +40,7 @@ The catalog object
 
 ## Schema
 
-<dl>
-<dt>`id_to_shortname`</dt>
-<dd>A mapping of IDs to short names.</dd>
-</dl>
+* `id_to_shortname`: A mapping of IDs to short names.
 
 ## Operations
 
