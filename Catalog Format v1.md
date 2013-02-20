@@ -72,6 +72,21 @@ A rename should ensure consistent reads throughout the process.
 
 Each project file (a file inside the `projects` directory) will be stored as a JSON object.
 
+* `id`: The project's unique ID.  This identifier should not change, even across name and short name
+  changes.  Must not be empty.
+* `shortname`: The project's unique, readable identifier.  This should be unique inside of the
+  catalog, but it can change.  Must not be empty.
+* `name`: The project's human-readable name.  Must not be empty.
+* `description` (optional): A human-readable description about the project.  Its format is unspecified, but it
+  is expected to be plain text.
+* `tags` (optional): A list of string tags.
+* `homepage` (optional): URL for the project
+* `vcs` (optional)
+    * `type`: One of `"cvs"`, `"svn"`, `"hg"`, `"git"`, `"bzr"`, `"darcs"`
+    * `url` (optional): upstream VCS URL
+* `per_host` (optional): Each key is a host key, and the values are objects with these keys:
+    * `path` (optional): The root folder of the project
+
 ## Example Project
 
     :::javascript
@@ -80,5 +95,13 @@ Each project file (a file inside the `projects` directory) will be stored as a J
         "shortname": "glados",
         "name": "GLaDOS",
         "description": "Giant Library and Distributed Organizing System",
-        "tags": ["go", "http", "os", "tools"]
+        "tags": ["go", "http", "os", "tools"],
+        "homepage": "https://bitbucket.org/zombiezen/team-973",
+        "vcs": {
+            "type": "hg",
+            "url": "https://bitbucket.org/zombiezen/team-973"
+        },
+        "per_host": {
+            "wheatley": {"path": "/usr/src/glados"}
+        }
     }
