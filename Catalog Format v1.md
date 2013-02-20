@@ -3,7 +3,8 @@
 # Specifications Used
 
 * [JSON](http://www.json.org/)
-* [RFC 4648](http://tools.ietf.org/html/rfc4648)
+* [RFC 3339](http://tools.ietf.org/html/rfc3339): Timestamps
+* [RFC 4648](http://tools.ietf.org/html/rfc4648): Base64 encoding
 
 # IDs
 
@@ -77,10 +78,12 @@ Each project file (a file inside the `projects` directory) will be stored as a J
 * `shortname`: The project's unique, readable identifier.  This should be unique inside of the
   catalog, but it can change.  Must not be empty.
 * `name`: The project's human-readable name.  Must not be empty.
-* `description` (optional): A human-readable description about the project.  Its format is unspecified, but it
-  is expected to be plain text.
+* `description` (optional): A human-readable description about the project.  Its format is
+  unspecified, but it is expected to be plain text.
 * `tags` (optional): A list of string tags.
 * `homepage` (optional): URL for the project
+* `catalog_time`: A RFC3339-formatted timestamp of when the the project was added to the catalog.
+* `create_time`: A RFC3339-formatted timestamp of when the the project was created.
 * `vcs` (optional)
     * `type`: One of `"cvs"`, `"svn"`, `"hg"`, `"git"`, `"bzr"`, `"darcs"`
     * `url` (optional): upstream VCS URL
@@ -97,6 +100,8 @@ Each project file (a file inside the `projects` directory) will be stored as a J
         "description": "Giant Library and Distributed Organizing System",
         "tags": ["go", "http", "os", "tools"],
         "homepage": "https://bitbucket.org/zombiezen/team-973",
+        "catalog_time": "2013-02-07T10:51:13-08:00",
+        "create_time": "2013-02-07T10:51:13-08:00",
         "vcs": {
             "type": "hg",
             "url": "https://bitbucket.org/zombiezen/team-973"
