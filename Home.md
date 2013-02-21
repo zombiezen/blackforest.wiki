@@ -17,6 +17,10 @@ purpose is to organize the vast amount of code I have created over the years.
 
 [Original Brainstorm Session](Brainstorm)
 
+# Docs
+
+* [Quickstart Guide](Quickstart)
+
 # Specs
 
 * [Catalog Format](Catalog Format v1)
