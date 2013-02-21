@@ -5,7 +5,7 @@
 Oh, it's you.  I think we can put aside our differences and organize code.  For science.  You
 monster.
 
-## The Idea
+# The Idea
 
 GLaDOS is the _**G**iant **L**ibrary **a**nd **D**istributed **O**rganizing **S**ystem_.  Its
 purpose is to organize the vast amount of code I have created over the years.
@@ -17,6 +17,6 @@ purpose is to organize the vast amount of code I have created over the years.
 
 [Original Brainstorm Session](Brainstorm)
 
-## Specs
+# Specs
 
 * [Catalog Format](Catalog Format v1)
