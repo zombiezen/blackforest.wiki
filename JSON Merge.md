@@ -69,7 +69,7 @@ If the value from File A and the value from File B are both objects, then:
 
 Let the *added keys* of a file's value be the set of keys that are present in the object that are
 not present in the old file's object.  Similarly, let the *removed keys* of a file's value be the
-set of keys that are not present in the object that are not present in the old file's object.  If
+set of keys that are not present in the object that were present in the old file's object.  If
 the old file's value is not an object, then the *added keys* set is all the keys in the file's value
 and the *removed keys* set is empty.
 
