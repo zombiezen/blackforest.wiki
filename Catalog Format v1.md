@@ -110,3 +110,9 @@ Each project file (a file inside the `projects` directory) will be stored as a J
             "wheatley": {"path": "/usr/src/glados"}
         }
     }
+
+# Extending the Catalog
+
+Catalog writers are encouraged to retain unrecognized keys in a JSON object, but are not required to
+do so.  The recommended way to add new data to projects and new data types is by creating new
+directories that reference the projects' IDs.
