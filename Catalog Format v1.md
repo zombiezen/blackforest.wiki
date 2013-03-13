@@ -17,6 +17,12 @@ An example:
 
     0x6f5d5dcc6b3849089d == "b11dzGs4SQid"
 
+# Short Names
+
+Every project has a short name, which is unique inside the catalog, but may change over time,
+whereas the ID of a project does not.  A short name must be a non-empty string consisting only of
+ASCII alphanumeric characters, hyphens, and underscores.
+
 # File Structure
 
     catalog
