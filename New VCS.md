@@ -8,8 +8,8 @@ ensuring that the VCS is integrated properly inside GLaDOS:
 1. Copy one of the existing VCS implementations and its tests.  The Mercurial
    VCS is the reference implementation, so it's usually a good starting point.
 
-       hg cp vcs/{hg,myvcs}.go
-       hg cp vcs/{hg,myvcs}_test.go
+        hg cp vcs/{hg,myvcs}.go
+        hg cp vcs/{hg,myvcs}_test.go
 
 2. Replace all instances of the old VCS name with yours and rewrite the tests to
    ensure it executes commands that make sense for your VCS.  Hack until the
