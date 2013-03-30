@@ -94,7 +94,8 @@ Each project file (a file inside the `projects` directory) will be stored as a J
     * `type`: One of `"cvs"`, `"svn"`, `"hg"`, `"git"`, `"bzr"`, `"darcs"`
     * `url` (optional): upstream VCS URL
 * `per_host` (optional): Each key is a host key, and the values are objects with these keys:
-    * `path` (optional): The root folder of the project
+    * `path` (optional): The path to the project, which may either reference the project's root
+      directory, or the file, if the project consists of a single file.
 
 ## Example Project
 
