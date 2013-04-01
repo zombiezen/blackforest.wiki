@@ -2,8 +2,10 @@
 
 The `vcs` package is designed to provide a VCS abstraction layer for GLaDOS
 commands.  It is mostly a matter of creating a type that implements `vcs.VCS`
-and a type that implements `vcs.WorkingCopy`, but here are the steps for
-ensuring that the VCS is integrated properly inside GLaDOS:
+and a type that implements `vcs.WorkingCopy`.  The `vcs.commandVCS` type does
+the bulk of the work as long as the command set is mostly Subversion-like.
+Here are the steps for ensuring that the VCS is integrated properly inside
+GLaDOS:
 
 1. Copy one of the existing VCS implementations and its tests.  The Mercurial
    VCS is the reference implementation, so it's usually a good starting point.
@@ -20,10 +22,7 @@ ensuring that the VCS is integrated properly inside GLaDOS:
 
 4. Make sure that your VCS has a defined constant in the [Catalog Format
    Spec](Catalog Format v1).  If it does not, you will need to add it to the
-   spec, the constants in the `catalog` package, and the list of valid VCS types
-   in the `main` package.
+   spec, the constants in the `catalog` package, and the VCS unit tests in the
+   `main` package.
 
-5. The GLaDOS checkout command also uses the VCS layer and does its own lookup.
-   Add to the `switch` statement inside `cmdCheckout` to allow checkouts.
-
-If you feel like this is complex, you're not alone.  See issue #34.
+5. Add your VCS implementation to the `knownVCS` variable in package `main`.
