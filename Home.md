@@ -25,6 +25,7 @@ purpose is to organize the vast amount of code I have created over the years.
 
 * [Catalog Format](Catalog Format v1)
 * [JSON Merge](JSON Merge)
+* [Search](Search)
 
 # Implementation
 
