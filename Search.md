@@ -4,10 +4,10 @@
     choice := primary ("OR" primary)*
     primary := "-" atom
              | atom
-    atom := TOKEN
-          | "tag:" TOKEN
+    atom := TERM
+          | "tag:" TERM
           | "(" query ")"
-    TOKEN := [^-\s()][^\s()]*
+    TERM := [^-\s()][^\s()]*
 
 # Algorithm
 
