@@ -111,7 +111,7 @@ Each project file (a file inside the `projects` directory) will be stored as a J
         "create_time": "2013-02-07T10:51:13-08:00",
         "vcs": {
             "type": "hg",
-            "url": "https://bitbucket.org/zombiezen/team-973"
+            "url": "https://bitbucket.org/zombiezen/blackforest"
         },
         "per_host": {
             "wheatley": {"path": "/usr/src/notamoron"}
