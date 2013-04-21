@@ -8,7 +8,7 @@
 
 # IDs
 
-GLaDOS IDs are 72-bit (9-byte) unsigned integers, encoded as Base64.  The two non-alphanumeric
+Black Forest IDs are 72-bit (9-byte) unsigned integers, encoded as Base64.  The two non-alphanumeric
 characters -- 62 and 63 -- are `-` (hyphen) and `_` (underscore), respectively.  This is the
 alternate encoding specified in RFC 4648. Because the IDs are 9-byte entities, there is no need for
 padding characters.
@@ -30,7 +30,7 @@ ASCII alphanumeric characters, hyphens, and underscores.
     ├── catalog.lock
     ├── projects
     │   ├── amethyst.json
-    │   └── glados.json
+    │   └── blackforest.json
     └── version.json
 
 # version.json
@@ -71,7 +71,7 @@ A rename should ensure consistent reads throughout the process.
     :::javascript
     {
         "id_to_shortname": {
-            "b11dzGs4SQid": "glados"
+            "b11dzGs4SQid": "blackforest"
         }
     }
 
@@ -102,11 +102,11 @@ Each project file (a file inside the `projects` directory) will be stored as a J
     :::javascript
     {
         "id": "b11dzGs4SQid",
-        "shortname": "glados",
-        "name": "GLaDOS",
+        "shortname": "blackforest",
+        "name": "Black Forest",
         "description": "Giant Library and Distributed Organizing System",
         "tags": ["go", "http", "os", "tools"],
-        "homepage": "https://bitbucket.org/zombiezen/team-973",
+        "homepage": "https://bitbucket.org/zombiezen/blackforest",
         "catalog_time": "2013-02-07T10:51:13-08:00",
         "create_time": "2013-02-07T10:51:13-08:00",
         "vcs": {
@@ -114,7 +114,7 @@ Each project file (a file inside the `projects` directory) will be stored as a J
             "url": "https://bitbucket.org/zombiezen/team-973"
         },
         "per_host": {
-            "wheatley": {"path": "/usr/src/glados"}
+            "wheatley": {"path": "/usr/src/notamoron"}
         }
     }
 
